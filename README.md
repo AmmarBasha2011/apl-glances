@@ -24,7 +24,7 @@ pip install Glances
 
 ## الكلمات اللي بتضيفها
 
-**1073 عنصراً عربياً** (الدوال: 787، الثوابت: 286).
+**1069 عنصراً عربياً** (الدوال: 783، الثوابت: 286).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -62,10 +62,6 @@ pip install Glances
 | `جلانسيس_ابي_جلانسيس_API_توب_بروسيس` | `glances.api.GlancesAPI.top_process` | دالة |
 | `جلانسيس_ابي_دوك_ريندير` | `glances.api_doc.render` | دالة |
 | `جلانسيس_ابي_دوك_مين` | `glances.api_doc.main` | دالة |
-| `جلانسيس_اكتيونس_اكتيون_أساس_جلانسيس_اكتيون_أساس` | `glances.actions.action_base.GlancesActionBase` | دالة |
-| `جلانسيس_اكتيونس_اكتيون_أساس_جلانسيس_اكتيون_أساس_هل_افيلابل` | `glances.actions.action_base.GlancesActionBase.is_available` | دالة |
-| `جلانسيس_اكتيونس_اكتيون_أساس_جلانسيس_اكتيون_أساس_يكسيكوت` | `glances.actions.action_base.GlancesActionBase.execute` | دالة |
-| `جلانسيس_اكتيونس_اكتيون_أساس_ديسكوفير_اكتيونس` | `glances.actions.action_base.discover_actions` | دالة |
 | `جلانسيس_اليرتس_جلانسيس_اليرتس` | `glances.alerts.GlancesAlerts` | دالة |
 | `جلانسيس_اليرتس_جلانسيس_اليرتس_جلب_هيستوري` | `glances.alerts.GlancesAlerts.get_history` | دالة |
 | `جلانسيس_اليرتس_جلانسيس_اليرتس_جلب_ونجوينج` | `glances.alerts.GlancesAlerts.get_ongoing` | دالة |
