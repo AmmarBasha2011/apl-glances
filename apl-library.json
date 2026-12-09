@@ -1,20 +1,20 @@
 {
-  "name": "glances",
-  "package": "Glances",
-  "version": "1.0.0",
-  "title": "مكتبة glances — مكتبة glances للغة APL للغة APL",
-  "description": "مكتبة glances للغة APL. كلمات عربية للغة APL تلف حزمة glances.",
-  "entry": "glances_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "Glances"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "glances"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-glances"
+ "name": "glances",
+ "package": "Glances",
+ "version": "1.0.0",
+ "title": "مكتبة glances للغة APL",
+ "description": "مكتبة glances للغة APL. كلمات عربية للغة APL تلف حزمة glances.",
+ "entry": "glances_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "Glances"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "glances"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-glances"
 }
